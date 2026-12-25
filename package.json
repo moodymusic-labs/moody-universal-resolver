@@ -1,0 +1,46 @@
+{
+  "name": "@moodymusic/universal-resolver",
+  "version": "1.0.0",
+  "description": "Moody Universal Music Resolver (MUMR) — zero-dependency, provider-agnostic cross-platform playlist import and metadata resolution engine with ISO 3901 ISRC matching, confidence-scored fuzzy resolution, canonical mapping, deduplication, and pluggable adapters.",
+  "type": "module",
+  "sideEffects": false,
+  "main": "./src/index.js",
+  "types": "./src/index.d.ts",
+  "bin": {
+    "mumr": "./bin/mumr.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./src/index.d.ts",
+      "import": "./src/index.js",
+      "default": "./src/index.js"
+    }
+  },
+  "files": [
+    "bin/",
+    "src/",
+    "README.md",
+    "LICENSE"
+  ],
+  "homepage": "https://labs.moodymusic.xyz",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/moodymusic-labs/moody-universal-resolver.git"
+  },
+  "scripts": {
+    "test": "node --test tests/*.test.js"
+  },
+  "keywords": [
+    "music-metadata",
+    "playlist-migration",
+    "isrc",
+    "iso-3901",
+    "fuzzy-matching",
+    "moody-music",
+    "resolver"
+  ],
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
